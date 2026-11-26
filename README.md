@@ -12,7 +12,7 @@ One funny fortune for a fortune cookie: you will meet a tall, dark stranger who 
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (97 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (98 characters, one line, deterministic).
 
 ---
 
